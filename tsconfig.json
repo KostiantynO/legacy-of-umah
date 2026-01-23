@@ -40,9 +40,9 @@
     "eslint.config.mjs",
     "tailwind.config.ts",
     "postcss.config.mjs",
+    "markdownlint.mjs",
     // "remark-html.d.ts",
     // "importMeta.d.ts",
-
     "workers.ts"
   ],
   "exclude": ["node_modules"]

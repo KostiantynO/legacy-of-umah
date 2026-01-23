@@ -30,7 +30,7 @@ const HomePage = () => {
   return (
     <TwoPillarsBG>
       <Container className="flex flex-grow flex-col px-0">
-        <Topic>Legacy of Umah: Potato Chronicles</Topic>
+        <Topic>Legacy of Umah: Potato 🍠 Chronicles</Topic>
 
         <MainContentBG>
           <DecorDragons />

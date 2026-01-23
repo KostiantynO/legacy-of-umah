@@ -1,66 +1,125 @@
 ---
 author: Ash
-title: The Whispers of Changes
-summary: Kain reflects on a feeling of great changes
+title: Umah protects Kain during sleep in Meridian :)
+summary: First Cha-aauuuhhhh-pter :D
 createdAt: 2024-12-30
-updatedAt: 2025-01-02
+updatedAt: 2026-01-23
 ---
 
-<h1>Chapter One: The Whispers of Changes<br/>
-   "Welcome to New Era"</h1>
+<h1>First Cha-aauuuhhhh-pter :D<br/>
+   "Umah protects Kain during sleep in Meridian"</h1>
 
 <img src="/breaker.webp" width="450" height="47">
 
-The world was once fractured, a battleground for gods and mortals, vampires and
-Hylden. In the distance, the winds whispered of something greater, something
-beyond the reach of even the Elder God who fed upon the souls of those who dared
-to challenge his reign. But whispers were not enough. It would take more than
-whispers to overthrow the one who had fed on the very essence of life for eons.
+She protects him for 200 years... From other vamps, from sarafan guards...
 
-Kain stood at the precipice of his power, contemplating the impossible. The Dark
-Gifts bestowed upon him by his kind were vast—limitless in their potential—but
-they were his alone. Or so he had thought. The Seer, that enigmatic being, had
-shattered the illusion, offering him the taste of Hylden power. Her blood, a
-gift more potent than anything he had known, had awakened something within him.
-A new potential, a new way to conquer.
+From scums and docks drunkards.
 
-But what if... what if there were more to this? What if the very thing that
-separated vampires from the Hylden, the very core of their existence, was a lie?
+From slums burglars...
 
-Kain had once believed that only vampires could wield the Dark Gifts—each one
-unique to the bearer. Umah had been clear on that. Yet, in a twist of fate, the
-Seer’s gift had revealed the truth: the Dark Gift was not an exclusive power,
-but one that could be shared, transferred. In the quiet moments of reflection,
-Kain realized that the very thing that made them different—their thirst for
-blood, their insatiable hunger—could be turned into a weapon. What if vampires
-could feed not only on each other but on Hylden as well? What if the Hylden,
-with their boundless arrogance and destructive power, could learn the value of
-cooperation?
+From master thief shadow, having restless hands...
 
-A world where vampires and Hylden united would be unstoppable. Imagine the
-symphony of power, a harmonious dance between blood and will. Hylden would shed
-their arrogance, humbled by the strength of unity. Vampires, in turn, would no
-longer be isolated in their pursuit of dominion, but elevated to a collective
-force. A single drop of blood could change everything. The Dark Gifts would no
-longer be singular, but shared, multiplied—transforming all who partook.
+She silently whispers: 'Mister Garret... Master Thiiiiefff, they say..... Why do i have a pleasant opportunity to speak to you today, and here...?????
+Khmmmm???'
 
-But there was a cost. Such power, if harnessed improperly, could lead to
-unimaginable destruction. The Elder God, ever hungry, would not tolerate such a
-shift. His reign of terror would crumble under the weight of a united front. But
-what of the humans? They would be mere playthings, caught between the
-unstoppable forces of the Vampires and the Hylden. Their only hope would lie in
-the Ancients—those elusive beings who had long watched over the fragile human
-race. The Ancients, with their ageless wisdom, could be their last line of
-defense. But even they would not stand against the might of an army empowered by
-shared blood and boundless ambition.
+Garret: 'Ouuhh... Ooops :)))😅😅😅 please forgive me, mylady... It was a mistake. My mistake. A wrong time. A wrong house.' *gulp, sweating, almost invisible to normal people, but hearing a voice disturbingly close, right near his ear... Like 1 cm from him...*
 
-And so, the question remained: Could the Ancients rise above their own nature?
-Could they intertwine with humanity in ways never before imagined? Could they
-sire children, bringing forth a new race—one that bore the strength of the
-divine and the heart of mortals? A new era was coming, one where power would no
-longer be hoarded but shared, and the boundaries between vampires, Hylden, and
-humans would be forever blurred.
+Umah: *not visible to the eye, just a voice in the mist, in the dark lit room. Whispering to the 'master', behind his ear* Master... Thief... Who are you really ??? :))) Do you like to give girls a present??? :))) Do you give gifts only to good girls? I am a hodna lady. Do you punish bad girls? Or naughty ones? I can be that too. For you... Mister Garret...
 
-Kain knew that the path forward would not be easy. But for the first time in his
-existence, he understood what was at stake. The world needed to evolve, or it
-would be consumed.
+...
+
+...
+
+...
+
+Why are you silent..., my dear... Oh, my!
+
+Are you a Santa??? :)))
+
+That is the only reason I can see for you to be in such place, in such time of the day and year..., alive... Miiiister Garret... :)
+
+Garret: *sweating like a man who has prayed to his gods already* p-p-p... please... Mylady ... I am a good thief... I don't harm... I only take... I steal... I wouldn't lie...
+
+...to you, at least, hehehe :)))
+
+Umah: sshhhh, silence, my dear friend, don't be so afraid of me...
+We are familiar with each other, aren't we?
+
+Garret (VO): gulping where is the air in my lungs? Maybe if i don't breath, she will think i am dead already... Or smth... And polite enough to not interrupt her...
+
+...
+
+...
+
+...
+
+Umah: Why!, I see you have manners, my 'looord' :))) Staying silent for so long will not buy you more time... You know, Garret, I can wait... *two long sharp white teeth appear behind the Garret, just a millimeter from his neck*
+
+Garret: Please..., misstress, ... mercy ...
+*overheating, heart thumping like a steam parovoz*
+
+Umah: *in old draconic, but almost purring voice😼* puurrRRRELAX.
+
+Garret: heart slowing, breath returning
+
+Umah: You are not in danger with me...
+
+...
+
+Unless you try something really stupid :) ...
+
+...
+
+And you don't want to disappoint me, right??? Mister Garret...??? :)
+
+Garret: Mylady, i kindly ask you to spare my life, how ever low it may be, or of no use to you. But I may be resourceful! Just tell me what you need. And I will bring it to your majesty.
+
+Umah: Ouuhhh, flatterer... No need for the titles :))) Master Thief... We both know, why you are still alive... For song long ...
+Tresspassing on MY territory ...
+
+Garret: gulping again, but more calm Yes, your highness, only by your will am I allowed to take another breath, i understand ...
+
+Umah: Good, an obedient little hooman  :))) but you know me... I don't like slaves... A free man is much more interesting threat... Or a food... Depends on his skill... So, who you are, truly, Mister Garret?
+
+A friend?
+
+...
+
+Or a foe?
+
+...
+
+Who sent you?
+
+...
+
+Who told you about this place?
+
+...
+
+Don't rush...
+
+...
+
+Speak, and I will listen... For now :D
+
+...
+
+Garret: Thank you, your majesty. I arrived here alone. In truth, i wanted to 'try my luck' with some vampires...
+
+I planned initially to outsmart you... As arrogantly i was thinking of robbing you a get away clean... I am sorry, mylady...
+
+Umah: Ohh, my! What boldness! But truth nonetheless... Ok, little thief... Did you learn your lesson??? :)))
+
+Garret: Yes, mylady. You will not see me again.
+
+Umah: I choose what to do with you :))) I may want... Or need... To see you again... That is why you are still alive...
+
+Now...
+
+Go..., my night 'prince'...
+
+We will meet again. Soon. Hahah :)))
+
+Garret: Thank you! Thank you, mylady! Your are very gracious!
+I leave immediately...
