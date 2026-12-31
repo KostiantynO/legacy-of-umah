@@ -12,7 +12,7 @@ updatedAt: 2026-12-30
 <img src="/breaker.webp" width="450" height="47">
 
 What is the TRUE molitva? before eating lunch? at 17:21 is it lunch? Dinner? It
-is the first meal, cause was playing game from gamcore :D
+is the first meal, cause was playing game about a "My ... Family" from gamcore :D
 
 Food molitva for the people who learn it for the first time sounds almost stupid
 = like a useless stihotvorenie, nobody's paying attention to.
@@ -23,7 +23,7 @@ Like, one from Daedric sexy Princess? :D
 
 ---
 
-Or one from My Shut-In Demon Girl? :D When she eats her dinner with her demonic
+Or one from `My Shut-In Demon Girl`? :D When she eats her dinner with her demonic
 father at their mansion... Supported by butlers? :D Butt-lers :D? lol
 
 ---
@@ -167,12 +167,13 @@ in `The Whispering Ledger` :)
 
 ---
 
-heeey, what would you expect from someone, who has their four major links called
-like on the screenshot :D :D :D
+Heeey, what would you expect from someone, who has their four major links called
+like this :D :D :D
 
 <img src="/true-molitva.webp" width="492" height="196" alt="TRUE Molitva" title="TRUE Molitva of Ashmedai">
 
 Links on screenshot:
+
 [catGPT](https://chatgpt.com/)
 
 [Grokitty](https://grok.com/)
