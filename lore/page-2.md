@@ -1,9 +1,9 @@
 ---
 author: Ash
 title: Umah meets Garret again
-summary: Umah encounters Garret again 🌉
+summary: Umah encounters Garret 🌉
 createdAt: 2025-01-02
-updatedAt: 2026-01-23
+updatedAt: 2026-12-31
 ---
 
 <h1>Seconds ⏳ Cha-aaaAAHHH😋-pter :D<br/>
